@@ -2,7 +2,7 @@
   "name": "friendlyminter",
   "version": "0.1.0",
   "private": true,
-  "description": "Compressed-NFT (cNFT) minting platform for Solana — bulk upload, live cost estimation, and job-queue minting wrapped in a wallet-first dark UI.",
+  "description": "Compressed-NFT (cNFT) minting platform for Solana \u2014 bulk upload, live cost estimation, and job-queue minting wrapped in a wallet-first dark UI.",
   "author": {
     "name": "Piyush (@404Piyush)",
     "url": "https://github.com/404Piyush"
@@ -30,9 +30,9 @@
     "url": "https://github.com/404Piyush/FriendlyMinter/issues"
   },
   "scripts": {
-    "dev": "next dev --turbopack",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev --turbopack",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint"
   },
   "dependencies": {
